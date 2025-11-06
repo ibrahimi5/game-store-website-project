@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Edit game</h1>
+    <form action="/games/<%= game._id %>?_method=PUT" method="POST">
+		<label for="name">Name:</label>
+		<input type="text" name="name" id="name" value="<%= game.name %>" required />
+		<label for="price">Price:</label>
+		<input type="number" name="price" id="price" min="0" value="<%= game.price %>" required />
+		<label for="description">Description:</label>
+		<input type="text" name="description" id="description" value="<%= game.description %>" required />
+		<button type="submit">Edit Game</button>
+  </form>
+</body>
+</html>
