@@ -2,17 +2,17 @@
 //     $(this).toggleClass('show-description');1
 // });
 
-const divEls = document.querySelectorAll("div");
-divEls[0].addEventListener("click",() => {
-    divEls[0].classList.toggle("show-description")
+const popularGamesEls = document.querySelectorAll(".game-div");
+popularGamesEls[0].addEventListener("click",() => {
+    popularGamesEls[0].classList.toggle("show-description")
 });
 
-divEls[1].addEventListener("click",() => {
-    divEls[1].classList.toggle("show-description")
+popularGamesEls[1].addEventListener("click",() => {
+    popularGamesEls[1].classList.toggle("show-description")
 });
 
-divEls[2].addEventListener("click",() => {
-    divEls[2].classList.toggle("show-description")
+popularGamesEls[2].addEventListener("click",() => {
+    popularGamesEls[2].classList.toggle("show-description")
 });
 
 // const showDescription = () => {

@@ -36,16 +36,8 @@ app.use(passUserToView);
 app.use('/auth', authController);
 app.use('/games',gameRouter );
 
-// app.use((req, res, next) => {
-//   if (req.session.message) {
-//     res.locals.message = req.session.message;
-//     req.session.message = null;
-//   }
-//   next();
-// });
-
-
 app.get('/', (req, res) => {
+  console.log(req.session.user)
   res.render('home.ejs');
 });
 

@@ -1,0 +1,18 @@
+<nav>
+  <div id="nav-left">
+    <p ><a class="nav-links" href="/">Home page</a></p>
+    <p><a class="nav-links" href="/games">All games</a></p>
+    <p><a class="nav-links" href="/games/new">Create game</a></p>
+  </div>
+
+  <div id="nav-right">
+    <% if (user) { %>
+      <p><%= user.username %></p>
+      <p><a class="nav-links" href="/auth/sign-out">Sign out</a></p>
+    <% } else { %>
+      <p>Guest</p>
+      <p><a class="nav-links" href="/auth/sign-in">Sign in</a></p>
+    <% } %>
+  </div>
+     
+</nav>

@@ -9,44 +9,31 @@
   <title>Home Page</title>
 </head>
 <body>
-  <h1>Game Store</h1>
+  <%- include('./partials/_navbar.ejs') %>
+  <h1 id="home-h1">Game Store</h1>
   <h2>Home to your favourite games</h2>
-  <div class="first">
-    <p>Elden Ring <span class="price">$40</span><br />
+  <div class="game-div" id="first">
+    <h3 id="home-h3">Popular games</h3>
+    <p class="game-name-home">Elden Ring <span class="price">$40</span><br />
     <small>THE CRITICALLY ACCLAIMED FANTASY ACTION RPG. Rise, Tarnished, and be guided 
     by grace to brandish the power of the Elden Ring and become an Elden Lord 
     in the Lands Between. 
     </small></p>
   </div>
 
-  <div class="second">
-    <p>Overwatch 2 <span class="price">$0</span><br />
+  <div class="game-div" id="second">
+    <p class="game-name-home">Overwatch 2 <span class="price">$0</span><br />
     <small>Play for Free Today! Overwatch 2 is an always-on and ever-evolving team-based action game
     set in an optimistic future, where every match is the ultimate 5v5 battlefield brawl!
     </small></p>
   </div>
     
-  <div class="third">
-    <p>Nioh 2 <span class="price">$50</span><br />
+  <div class="game-div" id="third">
+    <p class="game-name-home">Nioh 2 <span class="price">$50</span><br />
     <small>Battle hordes of yokai in this masocore Action RPG. Create your protagonist
     and embark on an adventure across Japan during the Sengoku period.UNLEASH YOUR DARKNESS!
     </small></p>
   </div>
 
-
-  <!-- <% if (user) { %>
-    <h1>Welcome to the app, <%= user.username %>!</h1>
-    <p>
-      <a href="/auth/sign-out">Sign out</a>
-    </p>
-  <% } else { %>
-    <h1>Welcome to the app, guest.</h1>
-    <p>
-      <a href="/auth/sign-up">Sign up</a> or
-      <a href="/auth/sign-in">Sign in</a>.
-    </p>
-  <% } %>
-  <p><a href="/games">All games</a></p>
-  <p><a href="/games/new">Add games</a></p> -->
 </body>
 </html>

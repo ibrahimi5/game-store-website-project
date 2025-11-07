@@ -1,23 +1,38 @@
 body {
   font-family: helvetica, sans-serif;
   margin: 0 auto;
-  max-width: 600px;
-  background: rgb(0,0,20);
+  background-color: rgb(0,0,20);
 }
-div {
-  height: 200px;
-  background-size: cover;
-  position: relative;
-  margin: 40px 0 0 0;
-  border-radius: 12px;
+
+p{
+  color:rgb(220,220,220);
 }
-h1 {
-  font-family: "Asimovian", sans-serif;
+
+#home-h3{
+  position: absolute;
+  top: -45px;
+  color: rgb(220,220,220);
+}
+
+h1{
   font-weight: 400;
   font-style: normal;
   text-align: center;
-  font-size: 75px;
   color: rgb(0,0,255);
+}
+
+.game-div {
+  height: 200px;
+  background-size: cover;
+  position: relative;
+  margin: 40px auto;
+  border-radius: 12px;
+  max-width: 600px;
+  background-image:url("https://firstsiteguide.com/wp-content/uploads/2021/06/best-gaming-blogs.png") ;
+  background-color: rgb(0,0,0);
+}
+#home-h1 {
+  font-size: 75px;
   margin: 60px 0 0 0;
 }
 h2 {
@@ -25,7 +40,7 @@ h2 {
   color: rgb(0,0,190);
   margin: 0px 0 70px 0;
 }
-p {
+.game-name-home {
   color: rgba(200,200,200,1);
   background: linear-gradient(bottom, rgba(0,0,0,1), rgba(0,0,0,0));
   background: -webkit-linear-gradient(bottom, rgba(0,0,0,1), rgba(0,0,0,0));
@@ -42,6 +57,32 @@ p {
   -moz-transition: height .5s;
 }
 
+nav{
+    display:flex;
+    justify-content:space-between;
+    background-color: rgb(0,0,25);
+}
+
+.nav-links{
+  padding:8px;
+  margin:0 8px;
+  color: rgb(100,0,220);
+  text-decoration: none;
+}
+
+#nav-right{
+  display:flex;
+}
+
+#nav-left{
+  display:flex;
+  justify-content: center;
+}
+
+nav p{
+  font-size: 20px;
+}
+
 small {
   opacity: 0;
   font-weight: 400;
@@ -55,36 +96,51 @@ small {
   opacity: 1;
 }
 
-.first{
+#first{
   background-image: url("https://wallpaperaccess.com/full/2651943.jpg");
 }
-.second{
+#second{
   background-image: url("https://wallpaperaccess.com/full/2148647.jpg");
 }
-.third{
+#third{
   background-image: url("https://wallpaperaccess.com/full/2190858.jpg");
 }
 .price {
   float: right;
 }
-@media (max-width: 500px) {
-  h1 {
-    font-size: 50px;
-    margin-top: 20px;
-    line-height: 40px;
-  }
-  h2 {
-    font-size: 20px;
-    margin: 20px 0 30px 0;
-  }
-  div {
-    margin: 20px 12px 0 12px;
-  }
-  p {
-    font-size: 20px;
-    line-height: 24px;
-  }
-  small {
-    font-size: 20px;
-  }
+
+game-name-index{
+  color: rgba(200,200,200,1);
+  background: linear-gradient(bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+  background: -webkit-linear-gradient(bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+  background: -moz-linear-gradient(bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+  padding: 10px;
+  line-height: 28px;
+  text-align: justify;
+  position: absolute;
+  bottom: 0;
+  margin: 0;
+  height: 30px;
+}
+
+.price-index{
+  float: right;
+}
+
+#show-price{
+  font-size: 25px;
+  text-align: center;
+}
+
+#delete-button{
+  margin: 10px auto;
+}
+
+#delete-form{
+  text-align: center;
+}
+
+#edit-link{
+  display: flex;
+  justify-content: center;
 }

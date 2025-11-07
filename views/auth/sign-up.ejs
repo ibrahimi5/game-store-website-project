@@ -3,9 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Asimovian&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/stylesheets/forms.css">
   <title>Sign Up</title>
 </head>
 <body>
+  <%- include('../partials/_navbar.ejs') %>
   <h1>Create a new account!</h1>
   <form action="/auth/sign-up" method="POST">
     <label for="email">Email:</label>

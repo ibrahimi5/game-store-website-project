@@ -3,16 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/stylesheets/style.css">
     <title><%= game.name %></title>
 </head>
 <body>
+    <%- include('../partials/_navbar.ejs') %>
    <h1><%= game.name %></h1>
-   <p><%= game.description %></p>
-   <p><%= game.price %></p>
-   <p><%= game.owner.username %></p>
-   <a href="/games/<%= game._id %>/edit" >Edit game</a>
-   <form action="/games/<%= game._id %>?_method=DELETE" method="POST">
-        <button>Delete game</button>
+   <h2><%= game.owner.username %>'s game </h2>
+   <div class="game-div">
+        <p id="show-price">$<%= game.price %></p>
+   </div>
+   
+   <p class="game-description"><%= game.description %></p>
+
+   <div id="edit-link"><a href="/games/<%= game._id %>/edit" >Edit game</a></div>
+   <form id="delete-form" action="/games/<%= game._id %>?_method=DELETE" method="POST">
+        <button id="delete-button">Delete game</button>
    </form>
 </body>
 </html>

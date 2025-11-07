@@ -3,14 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/stylesheets/style.css">
     <title>Games</title>
 </head>
 <body>
+    <%- include('../partials/_navbar.ejs') %>
    <h1>All Games</h1>
    <ul>
         <% games.forEach((game) => { %>
             <li>
-                <a href="/games/<%= game._id %>"><%= game.name %></a>
+                <a  href="/games/<%= game._id %>">
+                    <div class="game-div">
+                        <p class="game-name-index"><%= game.name %><span class="price-index">$<%= game.price %></span></p>
+                    </div>
+                </a>
             </li>
         <% }) %>
     </ul> 
